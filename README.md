@@ -6,7 +6,6 @@ I'm a market intelligence and business applications professional based in India.
 
 I enjoy connecting the dots between research, commercial strategy and practical technology. GitHub is where I experiment, build things and document what I learn along the way.
 
-[Find me on LinkedIn ↗](https://www.linkedin.com/in/sharad-sharma1/)
 
 ## Things I work with
 
@@ -34,13 +33,13 @@ Dynamics 365 · Dataverse · Power Apps · Power Automate · Copilot Studio · S
 
 - 🔬 **Pharmaceutical commercial intelligence:** an independent application exploring how public clinical information can support competitive research. Private for now; public release subject to clearance.
 - 🤖 Exploring AI agents, responsible automation and human review in business workflows.
-- 🌱 Deepening my skills in SQL and Microsoft Power Platform, and preparing for the AB-410 exam.
+- 🌱 Deepening my skills in SQL and Microsoft Power Platform, and preparing for the next opportunity.
 
 ## A little beyond work
 
-🎧 I love listening to music.  
-🥾 I enjoy hiking.  
-🐶 I'm always happy to spend time playing with dogs.
+🎧 I love listening to music and go on a slow walk.  
+🥾 I enjoy hiking and making moka.  
+🐶 I can really become close with your dog if you happen to have one.
 
 I like learning new things, exchanging ideas and finding practical ways to make complex problems a little simpler.
 

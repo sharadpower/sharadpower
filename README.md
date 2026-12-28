@@ -35,12 +35,6 @@ Dynamics 365 · Dataverse · Power Apps · Power Automate · Copilot Studio · S
 - 🤖 Exploring AI agents, responsible automation and human review in business workflows.
 - 🌱 Deepening my skills in SQL and Microsoft Power Platform, and preparing for the next opportunity.
 
-## A little beyond work
-
-🎧 I love listening to music and go on a slow walk.  
-🥾 I enjoy hiking and making moka.  
-🐶 I can really become close with your dog if you happen to have one.
-
 I like learning new things, exchanging ideas and finding practical ways to make complex problems a little simpler.
 
 ---

@@ -31,9 +31,9 @@ Dynamics 365 · Dataverse · Power Apps · Power Automate · Copilot Studio · S
 
 ## Currently building & learning
 
-- 🔬 **Pharmaceutical commercial intelligence:** an independent application exploring how public clinical information can support competitive research. Private for now; public release subject to clearance.
-- 🤖 Exploring AI agents, responsible automation and human review in business workflows.
-- 🌱 Deepening my skills in SQL and Microsoft Power Platform, and preparing for the next opportunity.
+- 🤖 **[S-PRD Intelligence](https://github.com/sharadpower/s-prd-intelligence):** Designed and built an open-source AI agent skill for evidence-driven product discovery, product validation, requirements engineering and implementation handoff. Focused on traceable decisions, risk-based quality gates and human oversight of consequential decisions. [Explore the skill](https://github.com/sharadpower/s-prd-intelligence/blob/main/s-prd/SKILL.md).
+- 🔬 **Pharmaceutical commercial intelligence:** Developing an independent application exploring how public clinical information can support pharmaceutical competitive research. Private for now; public release subject to clearance.
+- 🌱 **Continuously learning:** Deepening my practical understanding of AI agent design, responsible automation, product and requirements engineering, SQL and Microsoft Power Platform through hands-on projects.
 
 I like learning new things, exchanging ideas and finding practical ways to make complex problems a little simpler.
 
